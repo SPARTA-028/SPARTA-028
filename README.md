@@ -27,9 +27,6 @@
 - 🌐 Pair it on the web: [talk-spar-pairing.zone.id](https://talk-spar-pairing.zone.id)
 - ⚡ Runs on my own Pterodactyl panel — fast, stable, always online
 
-### [TALKLESS---MAIN-BOT](https://github.com/SPARTA-028/TALKLESS---MAIN-BOT)
-WhatsApp automation — messaging, chat management, social media downloads and interactive commands.
-
 ---
 
 ## 🧰 Tech Stack
