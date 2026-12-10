@@ -10,7 +10,7 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-SpartaLeSparta-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SpartaLeSparta)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/254795452444)
-[![Portfolio](https://img.shields.io/badge/Portfolio-SPARTA28-FFD700?style=for-the-badge&logo=vercel&logoColor=black)](https://personal-portfolio-spartatech28-1886.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-SPARTA-028-FFD700?style=for-the-badge&logo=vercel&logoColor=black)](https://personal-portfolio-spartatech28-1886.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-spartatech28@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:spartatech28@gmail.com)
 
 </div>
@@ -19,7 +19,7 @@
 
 ## 🛡️ Featured Project
 
-### [TALKSPAR-MD](https://github.com/BMM-28/TALKSPAR-MD) — Multi-Device WhatsApp Bot
+### [TALKSPAR-MD](https://github.com/SPARTA-028/TALKSPAR-MD) — Multi-Device WhatsApp Bot
 
 **TALKSPAR-MD is a powerful multi-device WhatsApp bot built with Node.js** — your all-in-one chat companion. It packs **20+ command categories** into one bot: AI chat, music & video downloads, stickers, games, economy, social media downloaders, image creation, group admin tools, anti-delete, live sports scores and more.
 
@@ -27,7 +27,7 @@
 - 🌐 Pair it on the web: [talk-spar-pairing.zone.id](https://talk-spar-pairing.zone.id)
 - ⚡ Runs on my own Pterodactyl panel — fast, stable, always online
 
-### [TALKLESS---MAIN-BOT](https://github.com/BMM-28/TALKLESS---MAIN-BOT)
+### [TALKLESS---MAIN-BOT](https://github.com/SPARTA-028/TALKLESS---MAIN-BOT)
 WhatsApp automation — messaging, chat management, social media downloads and interactive commands.
 
 ---
@@ -48,8 +48,8 @@ WhatsApp automation — messaging, chat management, social media downloads and i
 
 <div align="center">
 
-![Sparta's GitHub stats](https://github-readme-stats.vercel.app/api?username=BMM-28&show_icons=true&theme=dark&title_color=FFD700&icon_color=00E5CC&text_color=C0C0C0&bg_color=0d1117&border_color=222222&hide_border=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BMM-28&layout=compact&theme=dark&title_color=FFD700&text_color=C0C0C0&bg_color=0d1117&border_color=222222&hide_border=false)
+![Sparta's GitHub stats](https://github-readme-stats.vercel.app/api?username=SPARTA-028&show_icons=true&theme=dark&title_color=FFD700&icon_color=00E5CC&text_color=C0C0C0&bg_color=0d1117&border_color=222222&hide_border=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SPARTA-028&layout=compact&theme=dark&title_color=FFD700&text_color=C0C0C0&bg_color=0d1117&border_color=222222&hide_border=false)
 
 </div>
 
