@@ -10,7 +10,7 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-SpartaLeSparta-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SpartaLeSparta)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/254795452444)
-[![Portfolio](https://img.shields.io/badge/Portfolio-SPARTA-028-FFD700?style=for-the-badge&logo=vercel&logoColor=black)](https://personal-portfolio-spartatech28-1886.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-SPARTA--028-FFD700?style=for-the-badge&logo=vercel&logoColor=black)](https://personal-portfolio-spartatech28-1886.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-spartatech28@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:spartatech28@gmail.com)
 
 </div>
